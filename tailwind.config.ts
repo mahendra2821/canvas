@@ -57,6 +57,24 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        canvas: {
+          bg: "hsl(var(--canvas-bg))",
+          grid: "hsl(var(--canvas-grid))",
+        },
+        toolbar: {
+          bg: "hsl(var(--toolbar-bg))",
+          border: "hsl(var(--toolbar-border))",
+        },
+        user: {
+          red: "hsl(var(--user-red))",
+          orange: "hsl(var(--user-orange))",
+          yellow: "hsl(var(--user-yellow))",
+          green: "hsl(var(--user-green))",
+          teal: "hsl(var(--user-teal))",
+          blue: "hsl(var(--user-blue))",
+          purple: "hsl(var(--user-purple))",
+          pink: "hsl(var(--user-pink))",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -65,25 +83,21 @@ export default {
       },
       keyframes: {
         "accordion-down": {
-          from: {
-            height: "0",
-          },
-          to: {
-            height: "var(--radix-accordion-content-height)",
-          },
+          from: { height: "0" },
+          to: { height: "var(--radix-accordion-content-height)" },
         },
         "accordion-up": {
-          from: {
-            height: "var(--radix-accordion-content-height)",
-          },
-          to: {
-            height: "0",
-          },
+          from: { height: "var(--radix-accordion-content-height)" },
+          to: { height: "0" },
         },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+      },
+      boxShadow: {
+        panel: "0 8px 32px -4px hsl(220 25% 10% / 0.1)",
+        tool: "0 2px 8px hsl(var(--primary) / 0.4)",
       },
     },
   },
