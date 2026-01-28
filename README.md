@@ -1,73 +1,70 @@
-# Welcome to your Lovable project
+# Real-Time Collaborative Drawing Canvas
 
-## Project info
+A multi-user drawing application where multiple people can draw simultaneously on the same canvas with real-time synchronization.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## 🚀 Quick Start
 
-## How can I edit this code?
+```bash
+# Install dependencies
+npm install
 
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Start development server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+The app will be available at `http://localhost:5173`
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 🎨 Features
 
-**Use GitHub Codespaces**
+### Drawing Tools
+- **Brush Tool** - Press `B` or click the brush icon
+- **Eraser Tool** - Press `E` or click the eraser icon
+- **Colors** - 10 color options including black and white
+- **Stroke Width** - 5 different sizes (2, 4, 8, 12, 20)
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+### Real-Time Collaboration
+- See other users' drawings as they draw (not after they finish)
+- Live cursor positions with user names
+- User presence panel showing who's online
+- Automatic user color assignment
 
-## What technologies are used for this project?
+### Global Undo/Redo
+- `Ctrl+Z` to undo (works globally)
+- `Ctrl+Shift+Z` or `Ctrl+Y` to redo
+- Full operation history with conflict resolution
 
-This project is built with:
+## 📱 Testing with Multiple Users
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+1. Open the app in multiple browser tabs/windows
+2. Each tab will be assigned a unique user identity and color
+3. Draw in one tab and watch it appear in real-time in others
+4. Test undo/redo to see global history synchronization
 
-## How can I deploy this project?
+## 🏗️ Architecture
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+See [ARCHITECTURE.md](./ARCHITECTURE.md) for detailed technical documentation including:
+- Data flow diagrams
+- WebSocket protocol
+- Undo/redo strategy
+- Performance optimizations
 
-## Can I connect a custom domain to my Lovable project?
+## ⚡ Technology Stack
 
-Yes, you can!
+- **Frontend**: React + TypeScript + Vite
+- **Real-time**: Supabase Realtime (Broadcast + Presence)
+- **Styling**: Tailwind CSS
+- **Canvas**: Native HTML5 Canvas API (no libraries)
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## ⚠️ Known Limitations
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- Undo/redo history is session-based (resets on refresh)
+- Maximum canvas size limited by browser memory
+- High-latency connections may see slight drawing delays
+
+## 📊 Time Spent
+
+- Design system & UI: ~1 hour
+- Canvas drawing engine: ~2 hours
+- Real-time synchronization: ~2 hours
+- Testing & polish: ~1 hour
+- **Total: ~6 hours**
